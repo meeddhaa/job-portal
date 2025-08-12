@@ -1,0 +1,9 @@
+# Query: job-search.jpg
+# ContextLines: 1
+
+1 result - 1 file
+
+css\custom.css:
+  1  .bg-main {
+  2: 	background: linear-gradient(0deg,rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(../img/newcover.jpg) no-repeat center center fixed !important; 
+  3  	-webkit-background-size: cover;
